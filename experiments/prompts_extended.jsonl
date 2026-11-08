@@ -1,0 +1,360 @@
+{"tag": "counting", "include": [{"class": "apple", "count": 1}], "prompt": "a photo of one apple", "wording": "word", "count": 1, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 1}], "prompt": "a photo of one banana", "wording": "word", "count": 1, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 1}], "prompt": "a photo of one orange", "wording": "word", "count": 1, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 1}], "prompt": "a photo of one cup", "wording": "word", "count": 1, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 1}], "prompt": "a photo of one bottle", "wording": "word", "count": 1, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 1}], "prompt": "a photo of one book", "wording": "word", "count": 1, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 1}], "prompt": "a photo of one chair", "wording": "word", "count": 1, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 1}], "prompt": "a photo of one car", "wording": "word", "count": 1, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 1}], "prompt": "a photo of one dog", "wording": "word", "count": 1, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 1}], "prompt": "a photo of one cat", "wording": "word", "count": 1, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 1}], "prompt": "a photo of one bird", "wording": "word", "count": 1, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 1}], "prompt": "a photo of one clock", "wording": "word", "count": 1, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 2}], "prompt": "a photo of two apples", "wording": "word", "count": 2, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 2}], "prompt": "a photo of two bananas", "wording": "word", "count": 2, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 2}], "prompt": "a photo of two oranges", "wording": "word", "count": 2, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 2}], "prompt": "a photo of two cups", "wording": "word", "count": 2, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 2}], "prompt": "a photo of two bottles", "wording": "word", "count": 2, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 2}], "prompt": "a photo of two books", "wording": "word", "count": 2, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 2}], "prompt": "a photo of two chairs", "wording": "word", "count": 2, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 2}], "prompt": "a photo of two cars", "wording": "word", "count": 2, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 2}], "prompt": "a photo of two dogs", "wording": "word", "count": 2, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 2}], "prompt": "a photo of two cats", "wording": "word", "count": 2, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 2}], "prompt": "a photo of two birds", "wording": "word", "count": 2, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 2}], "prompt": "a photo of two clocks", "wording": "word", "count": 2, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 3}], "prompt": "a photo of three apples", "wording": "word", "count": 3, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 3}], "prompt": "a photo of three bananas", "wording": "word", "count": 3, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 3}], "prompt": "a photo of three oranges", "wording": "word", "count": 3, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 3}], "prompt": "a photo of three cups", "wording": "word", "count": 3, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 3}], "prompt": "a photo of three bottles", "wording": "word", "count": 3, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 3}], "prompt": "a photo of three books", "wording": "word", "count": 3, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 3}], "prompt": "a photo of three chairs", "wording": "word", "count": 3, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 3}], "prompt": "a photo of three cars", "wording": "word", "count": 3, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 3}], "prompt": "a photo of three dogs", "wording": "word", "count": 3, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 3}], "prompt": "a photo of three cats", "wording": "word", "count": 3, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 3}], "prompt": "a photo of three birds", "wording": "word", "count": 3, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 3}], "prompt": "a photo of three clocks", "wording": "word", "count": 3, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 4}], "prompt": "a photo of four apples", "wording": "word", "count": 4, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 4}], "prompt": "a photo of four bananas", "wording": "word", "count": 4, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 4}], "prompt": "a photo of four oranges", "wording": "word", "count": 4, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 4}], "prompt": "a photo of four cups", "wording": "word", "count": 4, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 4}], "prompt": "a photo of four bottles", "wording": "word", "count": 4, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 4}], "prompt": "a photo of four books", "wording": "word", "count": 4, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 4}], "prompt": "a photo of four chairs", "wording": "word", "count": 4, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 4}], "prompt": "a photo of four cars", "wording": "word", "count": 4, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 4}], "prompt": "a photo of four dogs", "wording": "word", "count": 4, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 4}], "prompt": "a photo of four cats", "wording": "word", "count": 4, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 4}], "prompt": "a photo of four birds", "wording": "word", "count": 4, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 4}], "prompt": "a photo of four clocks", "wording": "word", "count": 4, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 5}], "prompt": "a photo of five apples", "wording": "word", "count": 5, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 5}], "prompt": "a photo of five bananas", "wording": "word", "count": 5, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 5}], "prompt": "a photo of five oranges", "wording": "word", "count": 5, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 5}], "prompt": "a photo of five cups", "wording": "word", "count": 5, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 5}], "prompt": "a photo of five bottles", "wording": "word", "count": 5, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 5}], "prompt": "a photo of five books", "wording": "word", "count": 5, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 5}], "prompt": "a photo of five chairs", "wording": "word", "count": 5, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 5}], "prompt": "a photo of five cars", "wording": "word", "count": 5, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 5}], "prompt": "a photo of five dogs", "wording": "word", "count": 5, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 5}], "prompt": "a photo of five cats", "wording": "word", "count": 5, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 5}], "prompt": "a photo of five birds", "wording": "word", "count": 5, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 5}], "prompt": "a photo of five clocks", "wording": "word", "count": 5, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 6}], "prompt": "a photo of six apples", "wording": "word", "count": 6, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 6}], "prompt": "a photo of six bananas", "wording": "word", "count": 6, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 6}], "prompt": "a photo of six oranges", "wording": "word", "count": 6, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 6}], "prompt": "a photo of six cups", "wording": "word", "count": 6, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 6}], "prompt": "a photo of six bottles", "wording": "word", "count": 6, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 6}], "prompt": "a photo of six books", "wording": "word", "count": 6, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 6}], "prompt": "a photo of six chairs", "wording": "word", "count": 6, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 6}], "prompt": "a photo of six cars", "wording": "word", "count": 6, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 6}], "prompt": "a photo of six dogs", "wording": "word", "count": 6, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 6}], "prompt": "a photo of six cats", "wording": "word", "count": 6, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 6}], "prompt": "a photo of six birds", "wording": "word", "count": 6, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 6}], "prompt": "a photo of six clocks", "wording": "word", "count": 6, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 7}], "prompt": "a photo of seven apples", "wording": "word", "count": 7, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 7}], "prompt": "a photo of seven bananas", "wording": "word", "count": 7, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 7}], "prompt": "a photo of seven oranges", "wording": "word", "count": 7, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 7}], "prompt": "a photo of seven cups", "wording": "word", "count": 7, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 7}], "prompt": "a photo of seven bottles", "wording": "word", "count": 7, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 7}], "prompt": "a photo of seven books", "wording": "word", "count": 7, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 7}], "prompt": "a photo of seven chairs", "wording": "word", "count": 7, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 7}], "prompt": "a photo of seven cars", "wording": "word", "count": 7, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 7}], "prompt": "a photo of seven dogs", "wording": "word", "count": 7, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 7}], "prompt": "a photo of seven cats", "wording": "word", "count": 7, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 7}], "prompt": "a photo of seven birds", "wording": "word", "count": 7, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 7}], "prompt": "a photo of seven clocks", "wording": "word", "count": 7, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 8}], "prompt": "a photo of eight apples", "wording": "word", "count": 8, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 8}], "prompt": "a photo of eight bananas", "wording": "word", "count": 8, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 8}], "prompt": "a photo of eight oranges", "wording": "word", "count": 8, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 8}], "prompt": "a photo of eight cups", "wording": "word", "count": 8, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 8}], "prompt": "a photo of eight bottles", "wording": "word", "count": 8, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 8}], "prompt": "a photo of eight books", "wording": "word", "count": 8, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 8}], "prompt": "a photo of eight chairs", "wording": "word", "count": 8, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 8}], "prompt": "a photo of eight cars", "wording": "word", "count": 8, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 8}], "prompt": "a photo of eight dogs", "wording": "word", "count": 8, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 8}], "prompt": "a photo of eight cats", "wording": "word", "count": 8, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 8}], "prompt": "a photo of eight birds", "wording": "word", "count": 8, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 8}], "prompt": "a photo of eight clocks", "wording": "word", "count": 8, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 9}], "prompt": "a photo of nine apples", "wording": "word", "count": 9, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 9}], "prompt": "a photo of nine bananas", "wording": "word", "count": 9, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 9}], "prompt": "a photo of nine oranges", "wording": "word", "count": 9, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 9}], "prompt": "a photo of nine cups", "wording": "word", "count": 9, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 9}], "prompt": "a photo of nine bottles", "wording": "word", "count": 9, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 9}], "prompt": "a photo of nine books", "wording": "word", "count": 9, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 9}], "prompt": "a photo of nine chairs", "wording": "word", "count": 9, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 9}], "prompt": "a photo of nine cars", "wording": "word", "count": 9, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 9}], "prompt": "a photo of nine dogs", "wording": "word", "count": 9, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 9}], "prompt": "a photo of nine cats", "wording": "word", "count": 9, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 9}], "prompt": "a photo of nine birds", "wording": "word", "count": 9, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 9}], "prompt": "a photo of nine clocks", "wording": "word", "count": 9, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 10}], "prompt": "a photo of ten apples", "wording": "word", "count": 10, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 10}], "prompt": "a photo of ten bananas", "wording": "word", "count": 10, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 10}], "prompt": "a photo of ten oranges", "wording": "word", "count": 10, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 10}], "prompt": "a photo of ten cups", "wording": "word", "count": 10, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 10}], "prompt": "a photo of ten bottles", "wording": "word", "count": 10, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 10}], "prompt": "a photo of ten books", "wording": "word", "count": 10, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 10}], "prompt": "a photo of ten chairs", "wording": "word", "count": 10, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 10}], "prompt": "a photo of ten cars", "wording": "word", "count": 10, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 10}], "prompt": "a photo of ten dogs", "wording": "word", "count": 10, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 10}], "prompt": "a photo of ten cats", "wording": "word", "count": 10, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 10}], "prompt": "a photo of ten birds", "wording": "word", "count": 10, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 10}], "prompt": "a photo of ten clocks", "wording": "word", "count": 10, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 1}], "prompt": "a photo of 1 apple", "wording": "digit", "count": 1, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 1}], "prompt": "a photo of 1 banana", "wording": "digit", "count": 1, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 1}], "prompt": "a photo of 1 orange", "wording": "digit", "count": 1, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 1}], "prompt": "a photo of 1 cup", "wording": "digit", "count": 1, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 1}], "prompt": "a photo of 1 bottle", "wording": "digit", "count": 1, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 1}], "prompt": "a photo of 1 book", "wording": "digit", "count": 1, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 1}], "prompt": "a photo of 1 chair", "wording": "digit", "count": 1, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 1}], "prompt": "a photo of 1 car", "wording": "digit", "count": 1, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 1}], "prompt": "a photo of 1 dog", "wording": "digit", "count": 1, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 1}], "prompt": "a photo of 1 cat", "wording": "digit", "count": 1, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 1}], "prompt": "a photo of 1 bird", "wording": "digit", "count": 1, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 1}], "prompt": "a photo of 1 clock", "wording": "digit", "count": 1, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 2}], "prompt": "a photo of 2 apples", "wording": "digit", "count": 2, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 2}], "prompt": "a photo of 2 bananas", "wording": "digit", "count": 2, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 2}], "prompt": "a photo of 2 oranges", "wording": "digit", "count": 2, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 2}], "prompt": "a photo of 2 cups", "wording": "digit", "count": 2, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 2}], "prompt": "a photo of 2 bottles", "wording": "digit", "count": 2, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 2}], "prompt": "a photo of 2 books", "wording": "digit", "count": 2, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 2}], "prompt": "a photo of 2 chairs", "wording": "digit", "count": 2, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 2}], "prompt": "a photo of 2 cars", "wording": "digit", "count": 2, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 2}], "prompt": "a photo of 2 dogs", "wording": "digit", "count": 2, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 2}], "prompt": "a photo of 2 cats", "wording": "digit", "count": 2, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 2}], "prompt": "a photo of 2 birds", "wording": "digit", "count": 2, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 2}], "prompt": "a photo of 2 clocks", "wording": "digit", "count": 2, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 3}], "prompt": "a photo of 3 apples", "wording": "digit", "count": 3, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 3}], "prompt": "a photo of 3 bananas", "wording": "digit", "count": 3, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 3}], "prompt": "a photo of 3 oranges", "wording": "digit", "count": 3, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 3}], "prompt": "a photo of 3 cups", "wording": "digit", "count": 3, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 3}], "prompt": "a photo of 3 bottles", "wording": "digit", "count": 3, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 3}], "prompt": "a photo of 3 books", "wording": "digit", "count": 3, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 3}], "prompt": "a photo of 3 chairs", "wording": "digit", "count": 3, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 3}], "prompt": "a photo of 3 cars", "wording": "digit", "count": 3, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 3}], "prompt": "a photo of 3 dogs", "wording": "digit", "count": 3, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 3}], "prompt": "a photo of 3 cats", "wording": "digit", "count": 3, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 3}], "prompt": "a photo of 3 birds", "wording": "digit", "count": 3, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 3}], "prompt": "a photo of 3 clocks", "wording": "digit", "count": 3, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 4}], "prompt": "a photo of 4 apples", "wording": "digit", "count": 4, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 4}], "prompt": "a photo of 4 bananas", "wording": "digit", "count": 4, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 4}], "prompt": "a photo of 4 oranges", "wording": "digit", "count": 4, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 4}], "prompt": "a photo of 4 cups", "wording": "digit", "count": 4, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 4}], "prompt": "a photo of 4 bottles", "wording": "digit", "count": 4, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 4}], "prompt": "a photo of 4 books", "wording": "digit", "count": 4, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 4}], "prompt": "a photo of 4 chairs", "wording": "digit", "count": 4, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 4}], "prompt": "a photo of 4 cars", "wording": "digit", "count": 4, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 4}], "prompt": "a photo of 4 dogs", "wording": "digit", "count": 4, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 4}], "prompt": "a photo of 4 cats", "wording": "digit", "count": 4, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 4}], "prompt": "a photo of 4 birds", "wording": "digit", "count": 4, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 4}], "prompt": "a photo of 4 clocks", "wording": "digit", "count": 4, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 5}], "prompt": "a photo of 5 apples", "wording": "digit", "count": 5, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 5}], "prompt": "a photo of 5 bananas", "wording": "digit", "count": 5, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 5}], "prompt": "a photo of 5 oranges", "wording": "digit", "count": 5, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 5}], "prompt": "a photo of 5 cups", "wording": "digit", "count": 5, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 5}], "prompt": "a photo of 5 bottles", "wording": "digit", "count": 5, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 5}], "prompt": "a photo of 5 books", "wording": "digit", "count": 5, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 5}], "prompt": "a photo of 5 chairs", "wording": "digit", "count": 5, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 5}], "prompt": "a photo of 5 cars", "wording": "digit", "count": 5, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 5}], "prompt": "a photo of 5 dogs", "wording": "digit", "count": 5, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 5}], "prompt": "a photo of 5 cats", "wording": "digit", "count": 5, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 5}], "prompt": "a photo of 5 birds", "wording": "digit", "count": 5, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 5}], "prompt": "a photo of 5 clocks", "wording": "digit", "count": 5, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 6}], "prompt": "a photo of 6 apples", "wording": "digit", "count": 6, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 6}], "prompt": "a photo of 6 bananas", "wording": "digit", "count": 6, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 6}], "prompt": "a photo of 6 oranges", "wording": "digit", "count": 6, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 6}], "prompt": "a photo of 6 cups", "wording": "digit", "count": 6, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 6}], "prompt": "a photo of 6 bottles", "wording": "digit", "count": 6, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 6}], "prompt": "a photo of 6 books", "wording": "digit", "count": 6, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 6}], "prompt": "a photo of 6 chairs", "wording": "digit", "count": 6, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 6}], "prompt": "a photo of 6 cars", "wording": "digit", "count": 6, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 6}], "prompt": "a photo of 6 dogs", "wording": "digit", "count": 6, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 6}], "prompt": "a photo of 6 cats", "wording": "digit", "count": 6, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 6}], "prompt": "a photo of 6 birds", "wording": "digit", "count": 6, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 6}], "prompt": "a photo of 6 clocks", "wording": "digit", "count": 6, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 7}], "prompt": "a photo of 7 apples", "wording": "digit", "count": 7, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 7}], "prompt": "a photo of 7 bananas", "wording": "digit", "count": 7, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 7}], "prompt": "a photo of 7 oranges", "wording": "digit", "count": 7, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 7}], "prompt": "a photo of 7 cups", "wording": "digit", "count": 7, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 7}], "prompt": "a photo of 7 bottles", "wording": "digit", "count": 7, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 7}], "prompt": "a photo of 7 books", "wording": "digit", "count": 7, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 7}], "prompt": "a photo of 7 chairs", "wording": "digit", "count": 7, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 7}], "prompt": "a photo of 7 cars", "wording": "digit", "count": 7, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 7}], "prompt": "a photo of 7 dogs", "wording": "digit", "count": 7, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 7}], "prompt": "a photo of 7 cats", "wording": "digit", "count": 7, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 7}], "prompt": "a photo of 7 birds", "wording": "digit", "count": 7, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 7}], "prompt": "a photo of 7 clocks", "wording": "digit", "count": 7, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 8}], "prompt": "a photo of 8 apples", "wording": "digit", "count": 8, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 8}], "prompt": "a photo of 8 bananas", "wording": "digit", "count": 8, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 8}], "prompt": "a photo of 8 oranges", "wording": "digit", "count": 8, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 8}], "prompt": "a photo of 8 cups", "wording": "digit", "count": 8, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 8}], "prompt": "a photo of 8 bottles", "wording": "digit", "count": 8, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 8}], "prompt": "a photo of 8 books", "wording": "digit", "count": 8, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 8}], "prompt": "a photo of 8 chairs", "wording": "digit", "count": 8, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 8}], "prompt": "a photo of 8 cars", "wording": "digit", "count": 8, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 8}], "prompt": "a photo of 8 dogs", "wording": "digit", "count": 8, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 8}], "prompt": "a photo of 8 cats", "wording": "digit", "count": 8, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 8}], "prompt": "a photo of 8 birds", "wording": "digit", "count": 8, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 8}], "prompt": "a photo of 8 clocks", "wording": "digit", "count": 8, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 9}], "prompt": "a photo of 9 apples", "wording": "digit", "count": 9, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 9}], "prompt": "a photo of 9 bananas", "wording": "digit", "count": 9, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 9}], "prompt": "a photo of 9 oranges", "wording": "digit", "count": 9, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 9}], "prompt": "a photo of 9 cups", "wording": "digit", "count": 9, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 9}], "prompt": "a photo of 9 bottles", "wording": "digit", "count": 9, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 9}], "prompt": "a photo of 9 books", "wording": "digit", "count": 9, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 9}], "prompt": "a photo of 9 chairs", "wording": "digit", "count": 9, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 9}], "prompt": "a photo of 9 cars", "wording": "digit", "count": 9, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 9}], "prompt": "a photo of 9 dogs", "wording": "digit", "count": 9, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 9}], "prompt": "a photo of 9 cats", "wording": "digit", "count": 9, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 9}], "prompt": "a photo of 9 birds", "wording": "digit", "count": 9, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 9}], "prompt": "a photo of 9 clocks", "wording": "digit", "count": 9, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 10}], "prompt": "a photo of 10 apples", "wording": "digit", "count": 10, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 10}], "prompt": "a photo of 10 bananas", "wording": "digit", "count": 10, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 10}], "prompt": "a photo of 10 oranges", "wording": "digit", "count": 10, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 10}], "prompt": "a photo of 10 cups", "wording": "digit", "count": 10, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 10}], "prompt": "a photo of 10 bottles", "wording": "digit", "count": 10, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 10}], "prompt": "a photo of 10 books", "wording": "digit", "count": 10, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 10}], "prompt": "a photo of 10 chairs", "wording": "digit", "count": 10, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 10}], "prompt": "a photo of 10 cars", "wording": "digit", "count": 10, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 10}], "prompt": "a photo of 10 dogs", "wording": "digit", "count": 10, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 10}], "prompt": "a photo of 10 cats", "wording": "digit", "count": 10, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 10}], "prompt": "a photo of 10 birds", "wording": "digit", "count": 10, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 10}], "prompt": "a photo of 10 clocks", "wording": "digit", "count": 10, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 1}], "prompt": "a photo of exactly one apple", "wording": "exactly", "count": 1, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 1}], "prompt": "a photo of exactly one banana", "wording": "exactly", "count": 1, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 1}], "prompt": "a photo of exactly one orange", "wording": "exactly", "count": 1, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 1}], "prompt": "a photo of exactly one cup", "wording": "exactly", "count": 1, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 1}], "prompt": "a photo of exactly one bottle", "wording": "exactly", "count": 1, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 1}], "prompt": "a photo of exactly one book", "wording": "exactly", "count": 1, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 1}], "prompt": "a photo of exactly one chair", "wording": "exactly", "count": 1, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 1}], "prompt": "a photo of exactly one car", "wording": "exactly", "count": 1, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 1}], "prompt": "a photo of exactly one dog", "wording": "exactly", "count": 1, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 1}], "prompt": "a photo of exactly one cat", "wording": "exactly", "count": 1, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 1}], "prompt": "a photo of exactly one bird", "wording": "exactly", "count": 1, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 1}], "prompt": "a photo of exactly one clock", "wording": "exactly", "count": 1, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 2}], "prompt": "a photo of exactly two apples", "wording": "exactly", "count": 2, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 2}], "prompt": "a photo of exactly two bananas", "wording": "exactly", "count": 2, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 2}], "prompt": "a photo of exactly two oranges", "wording": "exactly", "count": 2, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 2}], "prompt": "a photo of exactly two cups", "wording": "exactly", "count": 2, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 2}], "prompt": "a photo of exactly two bottles", "wording": "exactly", "count": 2, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 2}], "prompt": "a photo of exactly two books", "wording": "exactly", "count": 2, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 2}], "prompt": "a photo of exactly two chairs", "wording": "exactly", "count": 2, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 2}], "prompt": "a photo of exactly two cars", "wording": "exactly", "count": 2, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 2}], "prompt": "a photo of exactly two dogs", "wording": "exactly", "count": 2, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 2}], "prompt": "a photo of exactly two cats", "wording": "exactly", "count": 2, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 2}], "prompt": "a photo of exactly two birds", "wording": "exactly", "count": 2, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 2}], "prompt": "a photo of exactly two clocks", "wording": "exactly", "count": 2, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 3}], "prompt": "a photo of exactly three apples", "wording": "exactly", "count": 3, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 3}], "prompt": "a photo of exactly three bananas", "wording": "exactly", "count": 3, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 3}], "prompt": "a photo of exactly three oranges", "wording": "exactly", "count": 3, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 3}], "prompt": "a photo of exactly three cups", "wording": "exactly", "count": 3, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 3}], "prompt": "a photo of exactly three bottles", "wording": "exactly", "count": 3, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 3}], "prompt": "a photo of exactly three books", "wording": "exactly", "count": 3, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 3}], "prompt": "a photo of exactly three chairs", "wording": "exactly", "count": 3, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 3}], "prompt": "a photo of exactly three cars", "wording": "exactly", "count": 3, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 3}], "prompt": "a photo of exactly three dogs", "wording": "exactly", "count": 3, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 3}], "prompt": "a photo of exactly three cats", "wording": "exactly", "count": 3, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 3}], "prompt": "a photo of exactly three birds", "wording": "exactly", "count": 3, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 3}], "prompt": "a photo of exactly three clocks", "wording": "exactly", "count": 3, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 4}], "prompt": "a photo of exactly four apples", "wording": "exactly", "count": 4, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 4}], "prompt": "a photo of exactly four bananas", "wording": "exactly", "count": 4, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 4}], "prompt": "a photo of exactly four oranges", "wording": "exactly", "count": 4, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 4}], "prompt": "a photo of exactly four cups", "wording": "exactly", "count": 4, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 4}], "prompt": "a photo of exactly four bottles", "wording": "exactly", "count": 4, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 4}], "prompt": "a photo of exactly four books", "wording": "exactly", "count": 4, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 4}], "prompt": "a photo of exactly four chairs", "wording": "exactly", "count": 4, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 4}], "prompt": "a photo of exactly four cars", "wording": "exactly", "count": 4, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 4}], "prompt": "a photo of exactly four dogs", "wording": "exactly", "count": 4, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 4}], "prompt": "a photo of exactly four cats", "wording": "exactly", "count": 4, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 4}], "prompt": "a photo of exactly four birds", "wording": "exactly", "count": 4, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 4}], "prompt": "a photo of exactly four clocks", "wording": "exactly", "count": 4, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 5}], "prompt": "a photo of exactly five apples", "wording": "exactly", "count": 5, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 5}], "prompt": "a photo of exactly five bananas", "wording": "exactly", "count": 5, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 5}], "prompt": "a photo of exactly five oranges", "wording": "exactly", "count": 5, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 5}], "prompt": "a photo of exactly five cups", "wording": "exactly", "count": 5, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 5}], "prompt": "a photo of exactly five bottles", "wording": "exactly", "count": 5, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 5}], "prompt": "a photo of exactly five books", "wording": "exactly", "count": 5, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 5}], "prompt": "a photo of exactly five chairs", "wording": "exactly", "count": 5, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 5}], "prompt": "a photo of exactly five cars", "wording": "exactly", "count": 5, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 5}], "prompt": "a photo of exactly five dogs", "wording": "exactly", "count": 5, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 5}], "prompt": "a photo of exactly five cats", "wording": "exactly", "count": 5, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 5}], "prompt": "a photo of exactly five birds", "wording": "exactly", "count": 5, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 5}], "prompt": "a photo of exactly five clocks", "wording": "exactly", "count": 5, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 6}], "prompt": "a photo of exactly six apples", "wording": "exactly", "count": 6, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 6}], "prompt": "a photo of exactly six bananas", "wording": "exactly", "count": 6, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 6}], "prompt": "a photo of exactly six oranges", "wording": "exactly", "count": 6, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 6}], "prompt": "a photo of exactly six cups", "wording": "exactly", "count": 6, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 6}], "prompt": "a photo of exactly six bottles", "wording": "exactly", "count": 6, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 6}], "prompt": "a photo of exactly six books", "wording": "exactly", "count": 6, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 6}], "prompt": "a photo of exactly six chairs", "wording": "exactly", "count": 6, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 6}], "prompt": "a photo of exactly six cars", "wording": "exactly", "count": 6, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 6}], "prompt": "a photo of exactly six dogs", "wording": "exactly", "count": 6, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 6}], "prompt": "a photo of exactly six cats", "wording": "exactly", "count": 6, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 6}], "prompt": "a photo of exactly six birds", "wording": "exactly", "count": 6, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 6}], "prompt": "a photo of exactly six clocks", "wording": "exactly", "count": 6, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 7}], "prompt": "a photo of exactly seven apples", "wording": "exactly", "count": 7, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 7}], "prompt": "a photo of exactly seven bananas", "wording": "exactly", "count": 7, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 7}], "prompt": "a photo of exactly seven oranges", "wording": "exactly", "count": 7, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 7}], "prompt": "a photo of exactly seven cups", "wording": "exactly", "count": 7, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 7}], "prompt": "a photo of exactly seven bottles", "wording": "exactly", "count": 7, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 7}], "prompt": "a photo of exactly seven books", "wording": "exactly", "count": 7, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 7}], "prompt": "a photo of exactly seven chairs", "wording": "exactly", "count": 7, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 7}], "prompt": "a photo of exactly seven cars", "wording": "exactly", "count": 7, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 7}], "prompt": "a photo of exactly seven dogs", "wording": "exactly", "count": 7, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 7}], "prompt": "a photo of exactly seven cats", "wording": "exactly", "count": 7, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 7}], "prompt": "a photo of exactly seven birds", "wording": "exactly", "count": 7, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 7}], "prompt": "a photo of exactly seven clocks", "wording": "exactly", "count": 7, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 8}], "prompt": "a photo of exactly eight apples", "wording": "exactly", "count": 8, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 8}], "prompt": "a photo of exactly eight bananas", "wording": "exactly", "count": 8, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 8}], "prompt": "a photo of exactly eight oranges", "wording": "exactly", "count": 8, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 8}], "prompt": "a photo of exactly eight cups", "wording": "exactly", "count": 8, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 8}], "prompt": "a photo of exactly eight bottles", "wording": "exactly", "count": 8, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 8}], "prompt": "a photo of exactly eight books", "wording": "exactly", "count": 8, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 8}], "prompt": "a photo of exactly eight chairs", "wording": "exactly", "count": 8, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 8}], "prompt": "a photo of exactly eight cars", "wording": "exactly", "count": 8, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 8}], "prompt": "a photo of exactly eight dogs", "wording": "exactly", "count": 8, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 8}], "prompt": "a photo of exactly eight cats", "wording": "exactly", "count": 8, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 8}], "prompt": "a photo of exactly eight birds", "wording": "exactly", "count": 8, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 8}], "prompt": "a photo of exactly eight clocks", "wording": "exactly", "count": 8, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 9}], "prompt": "a photo of exactly nine apples", "wording": "exactly", "count": 9, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 9}], "prompt": "a photo of exactly nine bananas", "wording": "exactly", "count": 9, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 9}], "prompt": "a photo of exactly nine oranges", "wording": "exactly", "count": 9, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 9}], "prompt": "a photo of exactly nine cups", "wording": "exactly", "count": 9, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 9}], "prompt": "a photo of exactly nine bottles", "wording": "exactly", "count": 9, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 9}], "prompt": "a photo of exactly nine books", "wording": "exactly", "count": 9, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 9}], "prompt": "a photo of exactly nine chairs", "wording": "exactly", "count": 9, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 9}], "prompt": "a photo of exactly nine cars", "wording": "exactly", "count": 9, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 9}], "prompt": "a photo of exactly nine dogs", "wording": "exactly", "count": 9, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 9}], "prompt": "a photo of exactly nine cats", "wording": "exactly", "count": 9, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 9}], "prompt": "a photo of exactly nine birds", "wording": "exactly", "count": 9, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 9}], "prompt": "a photo of exactly nine clocks", "wording": "exactly", "count": 9, "object": "clock"}
+{"tag": "counting", "include": [{"class": "apple", "count": 10}], "prompt": "a photo of exactly ten apples", "wording": "exactly", "count": 10, "object": "apple"}
+{"tag": "counting", "include": [{"class": "banana", "count": 10}], "prompt": "a photo of exactly ten bananas", "wording": "exactly", "count": 10, "object": "banana"}
+{"tag": "counting", "include": [{"class": "orange", "count": 10}], "prompt": "a photo of exactly ten oranges", "wording": "exactly", "count": 10, "object": "orange"}
+{"tag": "counting", "include": [{"class": "cup", "count": 10}], "prompt": "a photo of exactly ten cups", "wording": "exactly", "count": 10, "object": "cup"}
+{"tag": "counting", "include": [{"class": "bottle", "count": 10}], "prompt": "a photo of exactly ten bottles", "wording": "exactly", "count": 10, "object": "bottle"}
+{"tag": "counting", "include": [{"class": "book", "count": 10}], "prompt": "a photo of exactly ten books", "wording": "exactly", "count": 10, "object": "book"}
+{"tag": "counting", "include": [{"class": "chair", "count": 10}], "prompt": "a photo of exactly ten chairs", "wording": "exactly", "count": 10, "object": "chair"}
+{"tag": "counting", "include": [{"class": "car", "count": 10}], "prompt": "a photo of exactly ten cars", "wording": "exactly", "count": 10, "object": "car"}
+{"tag": "counting", "include": [{"class": "dog", "count": 10}], "prompt": "a photo of exactly ten dogs", "wording": "exactly", "count": 10, "object": "dog"}
+{"tag": "counting", "include": [{"class": "cat", "count": 10}], "prompt": "a photo of exactly ten cats", "wording": "exactly", "count": 10, "object": "cat"}
+{"tag": "counting", "include": [{"class": "bird", "count": 10}], "prompt": "a photo of exactly ten birds", "wording": "exactly", "count": 10, "object": "bird"}
+{"tag": "counting", "include": [{"class": "clock", "count": 10}], "prompt": "a photo of exactly ten clocks", "wording": "exactly", "count": 10, "object": "clock"}
