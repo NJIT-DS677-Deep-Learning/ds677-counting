@@ -1,0 +1,85 @@
+job 1772244 on n0802 at Fri Dec 11 07:08:33 PM EST 2026
+NVIDIA A100-PCIE-40GB, 40960 MiB
+NVIDIA A100-PCIE-40GB, 40960 MiB
+task 4: model=sdxl-turbo wording=digit steps=1
+/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+120 prompts | model=sdxl-turbo steps=1 guidance=0.0
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/stabilityai/sdxl-turbo: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'stabilityai/sdxl-turbo'.
+/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/stabilityai/sdxl-turbo/revision/main: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..
+Will try to load from local cache.
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+Loading weights:   1%|          | 1/196 [00:00<01:53,  1.72it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 332.65it/s]
+Loading pipeline components...:  14%|█▍        | 1/7 [00:01<00:06,  1.01s/it]Loading pipeline components...:  43%|████▎     | 3/7 [00:01<00:01,  3.33it/s]
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 517/517 [00:00<00:00, 24753.77it/s]
+Loading pipeline components...:  71%|███████▏  | 5/7 [00:07<00:03,  1.76s/it]Loading pipeline components...:  86%|████████▌ | 6/7 [00:16<00:03,  3.87s/it]Loading pipeline components...: 100%|██████████| 7/7 [00:17<00:00,  2.43s/it]
+sdxl-turbo/digit/steps1:   0%|          | 0/120 [00:00<?, ?it/s]/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/diffusers/pipelines/stable_diffusion_xl/pipeline_stable_diffusion_xl.py:750: FutureWarning: `upcast_vae` is deprecated and will be removed in version 1.0.0. `upcast_vae` is deprecated. Please use `pipe.vae.to(torch.float32)`. For more details, please refer to: https://github.com/huggingface/diffusers/pull/12619#issue-3606633695.
+  deprecate(
+There are modules in AutoencoderKL that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+sdxl-turbo/digit/steps1:   0%|          | 0/120 [00:04<?, ?it/s]
+Traceback (most recent call last):
+  File "/mmfs1/course/2026/fall/ds/677/ikoutis/kp2233/ds677-counting/src/generate.py", line 86, in <module>
+    main()
+  File "/mmfs1/course/2026/fall/ds/677/ikoutis/kp2233/ds677-counting/src/generate.py", line 78, in main
+    images = pipe(prompt=row["prompt"], num_inference_steps=args.steps, guidance_scale=guidance,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/diffusers/pipelines/stable_diffusion_xl/pipeline_stable_diffusion_xl.py", line 1290, in __call__
+    image = self.vae.decode(latents, return_dict=False)[0]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/diffusers/utils/accelerate_utils.py", line 49, in wrapper
+    return method(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/diffusers/models/autoencoders/autoencoder_kl.py", line 235, in decode
+    decoded = self._decode(z).sample
+              ^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/diffusers/models/autoencoders/autoencoder_kl.py", line 206, in _decode
+    dec = self.decoder(z)
+          ^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/diffusers/models/autoencoders/vae.py", line 304, in forward
+    sample = up_block(sample, latent_embeds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/diffusers/models/unets/unet_2d_blocks.py", line 2643, in forward
+    hidden_states = upsampler(hidden_states)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/diffusers/models/upsampling.py", line 186, in forward
+    hidden_states = self.conv(hidden_states)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/torch/nn/modules/conv.py", line 565, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/torch/nn/modules/conv.py", line 560, in _conv_forward
+    return F.conv2d(
+           ^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1024.00 MiB. GPU 0 has a total capacity of 9.75 GiB of which 482.94 MiB is free. Process 13948 has 5.44 GiB memory in use. Process 13941 has 9.20 GiB memory in use. Including non-PyTorch memory, this process has 9.20 GiB memory in use. Process 13934 has 9.15 GiB memory in use. Of the allocated memory 8.48 GiB is allocated by PyTorch, and 575.27 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

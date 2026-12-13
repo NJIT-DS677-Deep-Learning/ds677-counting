@@ -1,0 +1,122 @@
+job 1772290 on n0803 at Fri Dec 11 07:58:37 PM EST 2026
+4480 images, counter = Qwen2.5-VL-3B counter
+
+CLAIM CHECK (wording=word, steps=1)
+      model bucket  accuracy   ci_low  ci_high     n
+  sd-turbo    2-3  0.479167 0.385417 0.583333  96.0
+  sd-turbo   6-10  0.087500 0.054167 0.125000 240.0
+sdxl-turbo    2-3  0.583333 0.489583 0.677083  96.0
+sdxl-turbo   6-10  0.145833 0.104167 0.191667 240.0
+
+REPLICATION
+ model  ours_owlv2  ci_low  ci_high  n_images  published_geneval
+ sd15    0.403125   0.350  0.45625       320               0.35
+ sd21    0.531250   0.475  0.58750       320               0.44
+
+WORDING (overall)
+      model wording  accuracy   ci_low  ci_high     n   bucket
+  sd-turbo   digit  0.272917 0.233333 0.314583 480.0 all 1-10
+  sd-turbo exactly  0.272917 0.233333 0.312500 480.0 all 1-10
+  sd-turbo    word  0.283333 0.243750 0.325000 480.0 all 1-10
+sdxl-turbo   digit  0.302083 0.260417 0.341667 480.0 all 1-10
+sdxl-turbo exactly  0.287500 0.247917 0.329167 480.0 all 1-10
+sdxl-turbo    word  0.347917 0.306250 0.391667 480.0 all 1-10
+
+STEPS
+      model  steps bucket  accuracy   ci_low  ci_high     n
+  sd-turbo      1      1  0.916667 0.833333 0.979167  48.0
+  sd-turbo      1    2-3  0.479167 0.385417 0.583333  96.0
+  sd-turbo      1    4-5  0.260417 0.177083 0.343750  96.0
+  sd-turbo      1   6-10  0.087500 0.054167 0.125000 240.0
+  sd-turbo      4      1  0.833333 0.729167 0.916667  48.0
+  sd-turbo      4    2-3  0.468750 0.375000 0.562500  96.0
+  sd-turbo      4    4-5  0.208333 0.125000 0.291667  96.0
+  sd-turbo      4   6-10  0.091667 0.058333 0.129167 240.0
+sdxl-turbo      1      1  0.895833 0.791667 0.979167  48.0
+sdxl-turbo      1    2-3  0.583333 0.489583 0.677083  96.0
+sdxl-turbo      1    4-5  0.343750 0.250000 0.437500  96.0
+sdxl-turbo      1   6-10  0.145833 0.104167 0.191667 240.0
+sdxl-turbo      4      1  0.875000 0.770833 0.958333  48.0
+sdxl-turbo      4    2-3  0.625000 0.531250 0.718750  96.0
+sdxl-turbo      4    4-5  0.270833 0.187500 0.364583  96.0
+sdxl-turbo      4   6-10  0.150000 0.104167 0.195833 240.0
+Traceback (most recent call last):
+  File "/mmfs1/course/2026/fall/ds/677/ikoutis/kp2233/ds677-counting/src/analyze.py", line 285, in <module>
+    main()
+  File "/mmfs1/course/2026/fall/ds/677/ikoutis/kp2233/ds677-counting/src/analyze.py", line 170, in main
+    hs[["path", "prompt", "requested", "predicted"]].assign(human="").to_csv(
+    ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/pandas/core/frame.py", line 4384, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 6302, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 6355, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['prompt'] not in index"
+4480 images, counter = OWLv2 counter (threshold 0.25)
+
+CLAIM CHECK (wording=word, steps=1)
+      model bucket  accuracy   ci_low  ci_high     n
+  sd-turbo    2-3  0.510417 0.416667 0.614583  96.0
+  sd-turbo   6-10  0.087500 0.054167 0.125000 240.0
+sdxl-turbo    2-3  0.635417 0.541667 0.729167  96.0
+sdxl-turbo   6-10  0.083333 0.050000 0.120833 240.0
+
+REPLICATION
+ model  ours_owlv2   ci_low  ci_high  n_images  published_geneval
+ sd15    0.340625 0.287500 0.393750       320               0.35
+ sd21    0.434375 0.378125 0.490625       320               0.44
+
+WORDING (overall)
+      model wording  accuracy   ci_low  ci_high     n   bucket
+  sd-turbo   digit  0.214583 0.177083 0.252083 480.0 all 1-10
+  sd-turbo exactly  0.225000 0.189583 0.262500 480.0 all 1-10
+  sd-turbo    word  0.266667 0.229167 0.306250 480.0 all 1-10
+sdxl-turbo   digit  0.272917 0.233333 0.314583 480.0 all 1-10
+sdxl-turbo exactly  0.285417 0.245833 0.325000 480.0 all 1-10
+sdxl-turbo    word  0.312500 0.272917 0.356250 480.0 all 1-10
+
+STEPS
+      model  steps bucket  accuracy   ci_low  ci_high     n
+  sd-turbo      1      1  0.833333 0.708333 0.937500  48.0
+  sd-turbo      1    2-3  0.510417 0.416667 0.614583  96.0
+  sd-turbo      1    4-5  0.187500 0.114583 0.270833  96.0
+  sd-turbo      1   6-10  0.087500 0.054167 0.125000 240.0
+  sd-turbo      4      1  0.833333 0.729167 0.937500  48.0
+  sd-turbo      4    2-3  0.427083 0.333333 0.531250  96.0
+  sd-turbo      4    4-5  0.177083 0.104167 0.260417  96.0
+  sd-turbo      4   6-10  0.075000 0.041667 0.108333 240.0
+sdxl-turbo      1      1  0.895833 0.812500 0.979167  48.0
+sdxl-turbo      1    2-3  0.635417 0.541667 0.729167  96.0
+sdxl-turbo      1    4-5  0.270833 0.187500 0.364583  96.0
+sdxl-turbo      1   6-10  0.083333 0.050000 0.120833 240.0
+sdxl-turbo      4      1  0.895833 0.812500 0.979167  48.0
+sdxl-turbo      4    2-3  0.583333 0.479167 0.677083  96.0
+sdxl-turbo      4    4-5  0.218750 0.135417 0.302083  96.0
+sdxl-turbo      4   6-10  0.095833 0.058333 0.133333 240.0
+
+THRESHOLD SENSITIVITY
+ threshold           0.15   0.25   0.35
+model      bucket                     
+sd-turbo   2-3     0.417  0.510  0.510
+           6-10    0.096  0.088  0.067
+sdxl-turbo 2-3     0.594  0.635  0.479
+           6-10    0.088  0.083  0.079
+
+figures written to experiments/results/owl/figures
+                                       counter   n  exact  within1   mae  mean_signed_error
+                                 Qwen2.5-VL-3B 246 0.7398   0.9024 0.411             -0.232
+OWLv2 (best settings: '{}', thr 0.25, iou 0.3) 246 0.4675   0.6260 2.024             -1.374
+                 OWLv2 (original plural query) 246 0.3577   0.4390 3.268             -3.130
+
+agreement overall: 0.481
+
+      model bucket  acc_vlm  acc_owl  agreement     n
+  sd-turbo    2-3    0.479    0.510      0.698  96.0
+  sd-turbo   6-10    0.088    0.088      0.212 240.0
+sdxl-turbo    2-3    0.583    0.635      0.708  96.0
+sdxl-turbo   6-10    0.146    0.083      0.271 240.0
+wrote experiments/results/compare
+wrote grid sdxl-turbo
+wrote grid sd-turbo

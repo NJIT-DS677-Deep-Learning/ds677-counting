@@ -1,0 +1,30 @@
+job 1772276 on n0802 at Fri Dec 11 07:18:09 PM EST 2026
+NVIDIA A100-PCIE-40GB, 40960 MiB
+NVIDIA A100-PCIE-40GB, 40960 MiB
+491 CountBenchQA photos
+Loading weights:   0%|          | 0/418 [00:00<?, ?it/s]Loading weights: 100%|██████████| 418/418 [00:00<00:00, 21591.37it/s]
+a photo of a {} | plural:   0%|          | 0/491 [00:00<?, ?it/s]a photo of a {} | plural:  21%|██        | 102/491 [00:30<01:54,  3.40it/s]a photo of a {} | plural:  21%|██        | 102/491 [00:48<01:54,  3.40it/s]a photo of a {} | plural:  42%|████▏     | 206/491 [01:00<01:23,  3.42it/s]a photo of a {} | plural:  42%|████▏     | 206/491 [01:18<01:23,  3.42it/s]a photo of a {} | plural:  62%|██████▏   | 305/491 [01:30<00:55,  3.36it/s]a photo of a {} | plural:  62%|██████▏   | 305/491 [01:48<00:55,  3.36it/s]a photo of a {} | plural:  83%|████████▎ | 406/491 [02:00<00:25,  3.35it/s]a photo of a {} | plural:  83%|████████▎ | 406/491 [02:18<00:25,  3.35it/s]a photo of a {} | plural: 100%|██████████| 491/491 [02:29<00:00,  3.29it/s]
+a photo of a {} | singular:   0%|          | 0/491 [00:00<?, ?it/s]a photo of a {} | singular:  21%|██▏       | 105/491 [00:30<01:51,  3.48it/s]a photo of a {} | singular:  21%|██▏       | 105/491 [00:40<01:51,  3.48it/s]a photo of a {} | singular:  43%|████▎     | 209/491 [01:00<01:21,  3.46it/s]a photo of a {} | singular:  43%|████▎     | 209/491 [01:10<01:21,  3.46it/s]a photo of a {} | singular:  63%|██████▎   | 309/491 [01:30<00:53,  3.40it/s]a photo of a {} | singular:  63%|██████▎   | 309/491 [01:40<00:53,  3.40it/s]a photo of a {} | singular:  84%|████████▎ | 410/491 [02:00<00:23,  3.38it/s]a photo of a {} | singular:  84%|████████▎ | 410/491 [02:10<00:23,  3.38it/s]a photo of a {} | singular: 100%|██████████| 491/491 [02:27<00:00,  3.32it/s]
+{} | plural:   0%|          | 0/491 [00:00<?, ?it/s]{} | plural:  21%|██▏       | 105/491 [00:30<01:51,  3.48it/s]{} | plural:  21%|██▏       | 105/491 [00:41<01:51,  3.48it/s]{} | plural:  43%|████▎     | 209/491 [01:00<01:21,  3.46it/s]{} | plural:  43%|████▎     | 209/491 [01:11<01:21,  3.46it/s]{} | plural:  63%|██████▎   | 309/491 [01:30<00:53,  3.40it/s]{} | plural:  63%|██████▎   | 309/491 [01:41<00:53,  3.40it/s]{} | plural:  84%|████████▍ | 412/491 [02:00<00:23,  3.40it/s]{} | plural:  84%|████████▍ | 412/491 [02:11<00:23,  3.40it/s]{} | plural: 100%|██████████| 491/491 [02:27<00:00,  3.34it/s]
+{} | singular:   0%|          | 0/491 [00:00<?, ?it/s]{} | singular:  22%|██▏       | 106/491 [00:30<01:49,  3.51it/s]{} | singular:  22%|██▏       | 106/491 [00:44<01:49,  3.51it/s]{} | singular:  43%|████▎     | 210/491 [01:00<01:20,  3.48it/s]{} | singular:  43%|████▎     | 210/491 [01:14<01:20,  3.48it/s]{} | singular:  63%|██████▎   | 309/491 [01:30<00:53,  3.39it/s]{} | singular:  63%|██████▎   | 309/491 [01:44<00:53,  3.39it/s]{} | singular:  83%|████████▎ | 409/491 [02:00<00:24,  3.37it/s]{} | singular:  83%|████████▎ | 409/491 [02:14<00:24,  3.37it/s]{} | singular: 100%|██████████| 491/491 [02:28<00:00,  3.32it/s]
+best on tune half: {'variant': '{} | singular', 'threshold': 0.25, 'iou': 0.3, 'n': 245, 'exact': 0.4408, 'within1': 0.6041, 'mae': 2.241, 'mean_signed_error': -1.588}
+{
+  "best_template": "{}",
+  "best_label_form": "singular",
+  "best_threshold": 0.25,
+  "best_iou": 0.3,
+  "test": {
+    "n": 246,
+    "exact": 0.4675,
+    "within1": 0.626,
+    "mae": 2.024,
+    "mean_signed_error": -1.374
+  },
+  "reference_plural_template_test": {
+    "n": 246,
+    "exact": 0.3577,
+    "within1": 0.439,
+    "mae": 3.268,
+    "mean_signed_error": -3.13
+  }
+}

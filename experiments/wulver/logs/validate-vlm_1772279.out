@@ -1,0 +1,8 @@
+job 1772279 on n0802 at Fri Dec 11 07:21:41 PM EST 2026
+NVIDIA A100-PCIE-40GB, 40960 MiB
+NVIDIA A100-PCIE-40GB, 40960 MiB
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 1/824 [00:00<04:05,  3.35it/s]Loading weights:   0%|          | 2/824 [00:00<02:50,  4.82it/s]Loading weights:  74%|███████▍  | 608/824 [00:00<00:00, 1433.45it/s]Loading weights:  93%|█████████▎| 765/824 [00:01<00:00, 469.36it/s] Loading weights: 100%|██████████| 824/824 [00:01<00:00, 464.03it/s]
+  0%|          | 0/246 [00:00<?, ?it/s]/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/transformers/models/qwen2_vl/image_processing_qwen2_vl.py:129: FutureWarning: Passing `min_pixels` and `max_pixels` to a processor call is deprecated and will be removed in v5.23. Pass in `size={'longest_edge': xxx, 'shortest_edge': xxx} to override the target size.`
+  warnings.warn(
+ 37%|███▋      | 91/246 [00:30<00:51,  3.02it/s] 37%|███▋      | 91/246 [00:48<00:51,  3.02it/s] 93%|█████████▎| 229/246 [01:00<00:04,  3.94it/s]100%|██████████| 246/246 [01:03<00:00,  3.85it/s]
+{"n": 246, "exact": 0.7398, "within1": 0.9024, "mae": 0.411, "mean_signed_error": -0.232}

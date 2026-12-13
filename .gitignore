@@ -1,10 +1,7 @@
 outputs/
-*.png
-!report/figures/*.png
 *.safetensors
 *.ckpt
 __pycache__/
 .ipynb_checkpoints/
 .cache/
-experiments/wulver/logs/*.out
-experiments/wulver/logs/*.err
+hf_cache/

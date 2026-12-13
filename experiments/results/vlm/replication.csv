@@ -1,0 +1,3 @@
+model,ours_owlv2,ci_low,ci_high,n_images,published_geneval
+sd15,0.403125,0.35,0.45625,320,0.35
+sd21,0.53125,0.475,0.5875,320,0.44

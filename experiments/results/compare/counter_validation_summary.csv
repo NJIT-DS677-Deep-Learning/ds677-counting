@@ -1,0 +1,4 @@
+counter,n,exact,within1,mae,mean_signed_error
+Qwen2.5-VL-3B,246,0.7398,0.9024,0.411,-0.232
+"OWLv2 (best settings: '{}', thr 0.25, iou 0.3)",246,0.4675,0.626,2.024,-1.374
+OWLv2 (original plural query),246,0.3577,0.439,3.268,-3.13

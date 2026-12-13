@@ -1,0 +1,20 @@
+job 1772242 on n0802 at Fri Dec 11 07:08:33 PM EST 2026
+NVIDIA A100-PCIE-40GB, 40960 MiB
+NVIDIA A100-PCIE-40GB, 40960 MiB
+task 2: model=sd-turbo wording=exactly steps=1
+/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+120 prompts | model=sd-turbo steps=1 guidance=0.0
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/stabilityai/sd-turbo: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'stabilityai/sd-turbo'.
+/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+/course/2026/fall/ds/677/ikoutis/kp2233/envs/ds677/lib/python3.11/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+Couldn't connect to the Hub: Cannot reach https://huggingface.co/api/models/stabilityai/sd-turbo/revision/main: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable..
+Will try to load from local cache.
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:04<00:19,  4.92s/it]
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 372/372 [00:00<00:00, 13869.90it/s]
+Loading pipeline components...:  40%|████      | 2/5 [00:05<00:06,  2.14s/it]Loading pipeline components...: 100%|██████████| 5/5 [00:05<00:00,  1.04s/it]
+You have disabled the safety checker for <class 'diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion.StableDiffusionPipeline'> by passing `safety_checker=None`. Ensure that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered results in services or applications open to the public. Both the diffusers team and Hugging Face strongly recommend to keep the safety filter enabled in all public facing circumstances, disabling it only for use-cases that involve analyzing network behavior or auditing its results. For more information, please have a look at https://github.com/huggingface/diffusers/pull/254 .
+sd-turbo/exactly/steps1:   0%|          | 0/120 [00:00<?, ?it/s]sd-turbo/exactly/steps1:  20%|██        | 24/120 [00:30<02:01,  1.26s/it]sd-turbo/exactly/steps1:  20%|██        | 24/120 [00:40<02:01,  1.26s/it]sd-turbo/exactly/steps1:  46%|████▌     | 55/120 [01:01<01:10,  1.09s/it]sd-turbo/exactly/steps1:  46%|████▌     | 55/120 [01:20<01:10,  1.09s/it]sd-turbo/exactly/steps1:  72%|███████▎  | 87/120 [01:31<00:33,  1.02s/it]sd-turbo/exactly/steps1:  72%|███████▎  | 87/120 [01:50<00:33,  1.02s/it]sd-turbo/exactly/steps1: 100%|██████████| 120/120 [02:02<00:00,  1.02it/s]sd-turbo/exactly/steps1: 100%|██████████| 120/120 [02:02<00:00,  1.02s/it]
+done
