@@ -102,6 +102,8 @@ GenEval found that counting is hard even for strong models (SD v1.5 scored 0.35,
 
 Both models are good at **one** object (about 90%), and both fall off quickly after that. SDXL-Turbo is ahead of SD-Turbo at most counts, most clearly at 2-5 (for example 72.9% vs 60.4% at 2, and 33.3% vs 22.9% at 4). For 8 and more objects both models are near the floor, and the confidence bands overlap a lot. So the bigger model counts somewhat better, but not dramatically, and neither model is reliable past 5.
 
+![SDXL-Turbo, "a photo of N apples" for N = 1 to 10 (seed 0). The label under each image shows the number asked for and the number the Qwen counter found. Up to 7 the pictures stay close, but at 8 to 10 the apples start to fill the whole frame.](report/figures/grid_sdxl-turbo.jpg){width=100%}
+
 ## C. Replication Anchor
 
 ### C.1 Reproducing GenEval's counting score
@@ -137,6 +139,18 @@ Because the counter is my own choice, I checked both counters on **real photos**
 
 Qwen is almost perfect for 2-5 objects (93-100%) but gets weaker for 6-10 (40-67%), and there it slightly *under*counts. This matters for Section E: big counts are measured less precisely, and since the counter tends to under-count on real photos, it should not be inventing the *over*counting I see on generated images. Because of this check, I use Qwen as the main counter and OWLv2 as a cross-check.
 
+**Hand check.** I also counted 60 SDXL-Turbo images myself (main setting, 6 per requested count, picked at random). I used a page that showed only the image and the object name, not the number that was asked for, so I wasn't biased.
+
+| | 1-5 objects (30 images) | 6-10 objects (30 images) | all 60 |
+|---|---|---|---|
+| Qwen gives the same count as me | 63.3% (83.3% within ±1) | 30.0% (60.0% within ±1) | 46.7% (71.7% within ±1) |
+| OWLv2 gives the same count as me | 56.7% (70.0% within ±1) | 33.3% (53.3% within ±1) | 45.0% (61.7% within ±1) |
+| **Image has the requested number (my count)** | 50.0% | **10.0%** | 30.0% |
+
+*Table 3. Hand check on 60 SDXL-Turbo images (`experiments/results/vlm/hand_check.csv`).*
+
+By my own count, SDXL-Turbo got 7 of 12 images right at 2-3 objects (58%) and only 3 of 30 at 6-10 (10%). I also saw the same over-counting: 63% of the images had too many objects and only 7% too few. The counters agree with me well for small counts but much less for big ones. For 6-10 objects Qwen usually counted a bit fewer objects than I did, which would make it slightly *over*estimate the model's accuracy there. So, if anything, the real 6-10 accuracy is even lower than the 14.6% I report. This is a small sample (6 images per count), so I use it as a sanity check, not as the main result.
+
 ## D. Perturbation Study: Prompt Wording
 
 ### D.1 Setup
@@ -162,7 +176,7 @@ Each wording has 480 images per model, so this part is 2,880 images in total. Al
 | | digit | 46.9% [37.5, 56.2] | 10.4% [6.7, 14.6] | 27.3% |
 | | exactly | 52.1% [41.7, 62.5] | 10.8% [7.1, 15.0] | 27.3% |
 
-*Table 3. Effect of the wording (Qwen counter, 1 step, 95% bootstrap CIs).*
+*Table 4. Effect of the wording (Qwen counter, 1 step, 95% bootstrap CIs).*
 
 What I found:
 
@@ -188,8 +202,8 @@ They don't, really. SDXL-Turbo goes from 58.3% to 62.5% at 2-3 and from 14.6% to
 
 | Part of the claim | Main counter (Qwen) | OWLv2 cross-check | Holds? |
 |---|---|---|---|
-| SDXL-Turbo < 20% at 6-10 | 14.6% [10.4, 19.2] | 8.3% (7.9-8.8% over thresholds 0.15-0.35) | **Yes, clearly**: even the top of the CI is under 20%, both counters agree, and it holds for all wordings and for 4 steps |
-| SDXL-Turbo > 50% at 2-3 | 58.3% [49.0, 67.7] | 63.5% at the chosen threshold (59.4% at 0.15, 47.9% at 0.35) | **Yes on average**, but the CI reaches down to 49% and one OWLv2 threshold falls below 50% |
+| SDXL-Turbo < 20% at 6-10 | 14.6% [10.4, 19.2] | 8.3% (7.9-8.8% over thresholds 0.15-0.35) | **Yes, clearly**: even the top of the CI is under 20%, both counters and my hand check (10%) agree, and it holds for all wordings and for 4 steps |
+| SDXL-Turbo > 50% at 2-3 | 58.3% [49.0, 67.7] | 63.5% at the chosen threshold (59.4% at 0.15, 47.9% at 0.35) | **Yes on average** (my hand check: 7 of 12), but the CI reaches down to 49% and one OWLv2 threshold falls below 50% |
 | SDXL-Turbo better than SD-Turbo | higher in both ranges | higher at 2-3, same at 6-10 | **Partly**: clearly better at small counts, about the same for large counts |
 
 ![SDXL-Turbo and SD-Turbo accuracy by requested count, measured with both counters (main setting). The two counters disagree on exact values, but both put SDXL-Turbo under 20% for 6-10 objects.](experiments/results/compare/fig7_claim_both_counters.png){width=100%}
@@ -208,7 +222,7 @@ My overall verdict is that **the claim holds**. The large-count part is very wel
 
 ### E.3 Limitations
 
-- **The counter is a model too.** Qwen gets 74% of real photos exactly right, and only 40-67% for 6-10 objects. My numbers for large counts are therefore approximate. I tried to handle this with a second counter, real-photo validation and the threshold check above.
+- **The counter is a model too.** Qwen gets 74% of real photos exactly right, and only 40-67% for 6-10 objects. On my hand check it matched my count for only 30% of the 6-10 images. My numbers for large counts are therefore approximate. I tried to handle this with a second counter, real-photo validation, my own hand check and the threshold check above.
 - **12 objects and 4 seeds.** Each point in Figure 1 is only 48 images, which is why the confidence bands are wide.
 - **One resolution and no guidance.** I used the Turbo models as their model cards recommend. Other settings could behave differently.
 
