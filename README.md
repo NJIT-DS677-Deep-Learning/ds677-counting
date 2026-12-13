@@ -5,30 +5,30 @@
 > **Claim** (approved at the Milestone-2 meeting):
 > I claim that SDXL-Turbo's exact-count accuracy falls below 20% for prompts asking for 6-10 objects while staying above 50% for prompts asking for 2-3 objects, and I will test it against the smaller SD-Turbo baseline on GenEval-style counting prompts extended to counts 1-10.
 
-- **Demo notebook:** [`demo/demo.ipynb`](demo/demo.ipynb) (runs on a free Colab GPU)
-- **Report:** `report/` (final PDF on Canvas)
-- **Wulver job scripts and logs:** [`experiments/wulver/`](experiments/wulver/)
+- Demo notebook: [`demo/demo.ipynb`](demo/demo.ipynb) (runs on a free Colab GPU)
+- Report: `report/` (final PDF on Canvas)
+- Wulver job scripts and logs: [`experiments/wulver/`](experiments/wulver/)
 
 ## Project at a glance
 
 | Component | What I did |
 |---|---|
-| **A. Model and Claim** | SDXL-Turbo (`stabilityai/sdxl-turbo`), a one-step model distilled from SDXL with Adversarial Diffusion Distillation, studied with the GenEval idea of using an automatic judge for one skill (counting). |
-| **B. Baseline** | SD-Turbo (`stabilityai/sd-turbo`): the smaller model distilled the same way from SD 2.1, run with the same prompts, seeds and settings. |
-| **C. Replication Anchor** | GenEval's 80 original counting prompts with SD v2.1 and SD v1.5, using GenEval's own settings (50 steps, guidance 9.0, seed 42, 4 images per prompt), compared with the published counting scores (0.44 and 0.35). |
-| **D. Perturbation Study** | Robustness probe on prompt wording: `five apples` vs `5 apples` vs `exactly five apples`, with everything else fixed. Side check: 1 vs 4 sampling steps. |
-| **E. Analysis and Outlook** | Accuracy against requested count, over- vs under-counting, per-object failures, and how much the counter itself can be trusted. |
+| A. Model and Claim | SDXL-Turbo (`stabilityai/sdxl-turbo`), a one-step model distilled from SDXL with Adversarial Diffusion Distillation, studied with the GenEval idea of using an automatic judge for one skill (counting). |
+| B. Baseline | SD-Turbo (`stabilityai/sd-turbo`): the smaller model distilled the same way from SD 2.1, run with the same prompts, seeds and settings. |
+| C. Replication Anchor | GenEval's 80 original counting prompts with SD v2.1 and SD v1.5, using GenEval's own settings (50 steps, guidance 9.0, seed 42, 4 images per prompt), compared with the published counting scores (0.44 and 0.35). |
+| D. Perturbation Study | Robustness probe on prompt wording: `five apples` vs `5 apples` vs `exactly five apples`, with everything else fixed. Side check: 1 vs 4 sampling steps. |
+| E. Analysis and Outlook | Accuracy against requested count, over- vs under-counting, per-object failures, and how much the counter itself can be trusted. |
 
 **Counting the objects.** I count objects in every image with two different automatic counters, and I checked both on real photos first (CountBenchQA test half, 246 photos with 2-10 objects):
 
-- **Qwen2.5-VL-3B-Instruct** (main counter): asked "How many apples are in this image?". 74% exact and 90% within +-1 on real photos.
-- **OWLv2** (`google/owlv2-base-patch16-ensemble`, cross-check): an open-vocabulary detector plus NMS. Its query format, threshold and NMS overlap were chosen on the other half of CountBenchQA only. It was much weaker on real photos and tends to undercount.
+- Qwen2.5-VL-3B-Instruct (main counter): asked "How many apples are in this image?". 74% exact and 90% within +-1 on real photos.
+- OWLv2 (`google/owlv2-base-patch16-ensemble`, cross-check): an open-vocabulary detector plus NMS. Its query format, threshold and NMS overlap were chosen on the other half of CountBenchQA only. It was much weaker on real photos and tends to undercount.
 
 ## Data
 
-- **Extended prompts** (`experiments/prompts_extended.jsonl`, from `src/prompts.py`): 12 COCO objects x counts 1-10 x 3 wordings = 360 prompts, 4 images each
-- **GenEval prompts** (`experiments/geneval_metadata.jsonl`), from https://github.com/djghosh13/geneval (80 counting prompts, counts 2-4)
-- **CountBenchQA** (real photos, used only to check the counters): https://huggingface.co/datasets/vikhyatk/CountBenchQA
+- Extended prompts (`experiments/prompts_extended.jsonl`, from `src/prompts.py`): 12 COCO objects x counts 1-10 x 3 wordings = 360 prompts, 4 images each
+- GenEval prompts (`experiments/geneval_metadata.jsonl`), from https://github.com/djghosh13/geneval (80 counting prompts, counts 2-4)
+- CountBenchQA (real photos, used only to check the counters): https://huggingface.co/datasets/vikhyatk/CountBenchQA
 
 No generated images or model weights are committed (see `.gitignore`). A few example images are in `report/figures/`.
 
