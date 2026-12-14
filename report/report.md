@@ -16,7 +16,7 @@ header-includes:
 
 **Repository:** <https://github.com/NJIT-DS677-Deep-Learning/ds677-counting>
 
-**Video presentation:** (to be added)
+**Video presentation:** <https://youtu.be/gn6nh4vOhI8>
 
 > **Claim (approved at the Milestone-2 meeting):** I claim that SDXL-Turbo's exact-count accuracy falls below 20% for prompts asking for 6-10 objects while staying above 50% for prompts asking for 2-3 objects, and I will test it against the smaller SD-Turbo baseline on GenEval-style counting prompts extended to counts 1-10.
 
@@ -204,7 +204,7 @@ Not really. SDXL-Turbo goes from 58.3% to 62.5% at 2-3 and from 14.6% to 15.0% a
 |---|---|---|---|
 | SDXL-Turbo < 20% at 6-10 | 14.6% [10.4, 19.2] | 8.3% (7.9-8.8% over thresholds 0.15-0.35) | Yes, clearly: even the top of the CI is under 20%, both counters and my hand check (10%) agree, and it holds for all wordings and for 4 steps |
 | SDXL-Turbo > 50% at 2-3 | 58.3% [49.0, 67.7] | 63.5% at the chosen threshold (59.4% at 0.15, 47.9% at 0.35) | Yes on average (my hand check: 7 of 12), but the CI reaches down to 49% and one OWLv2 threshold falls below 50% |
-| SDXL-Turbo better than SD-Turbo | higher in both ranges | higher at 2-3, same at 6-10 | Partly: clearly better at small counts, about the same for large counts |
+| SDXL-Turbo better than SD-Turbo | higher in both ranges | higher at 2-3, same at 6-10 | Partly: ahead at small counts, but the CIs overlap, so it is a trend and not a proven difference. About the same for large counts |
 
 ![SDXL-Turbo and SD-Turbo accuracy by requested count, measured with both counters (main setting). The two counters disagree on exact values, but both put SDXL-Turbo under 20% for 6-10 objects.](experiments/results/compare/fig7_claim_both_counters.png){width=100%}
 
